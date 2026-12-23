@@ -21,6 +21,17 @@
       "minCoreVersion": "0.2.0",
       "entitlement": "ledwall",
       "notes": "Projects keep their own cabinet weight and power, with a choice when the Library differs. The packing list shows Needed, Spare and Ship, and its PDF uses as many sheets as it needs. Flat screens can be made curved. Fixes for open curves."
+    },
+    {
+      "id": "showtime",
+      "version": "0.1.15",
+      "url": "https://github.com/europalco-av/europalco-modulos/releases/download/showtime-0.1.15/showtime-0.1.15.epm",
+      "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/showtime-0.1.15/showtime-0.1.15.epm.seal",
+      "sha256": "1d2fe5ec17220a54811c162cbbb1a1e58f67d474ae776524adda24cac5a62786",
+      "size": 1586544,
+      "minCoreVersion": "0.2.0",
+      "entitlement": "showtime",
+      "notes": "ShowTime now arrives and updates through the HUB, on Windows and Mac. Nothing else changes: your groups, connections, codes and settings stay as they are."
     }
   ]
 }
