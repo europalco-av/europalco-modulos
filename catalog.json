@@ -1,6 +1,17 @@
 {
   "modules": [
     {
+      "id": "diagram",
+      "version": "0.4.4",
+      "url": "https://github.com/europalco-av/europalco-modulos/releases/download/diagram-0.4.4/diagram-0.4.4.epm",
+      "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/diagram-0.4.4/diagram-0.4.4.epm.seal",
+      "sha256": "fdb4ae41fdd8dd6e2701758d6cfbb2d19b851d4287ae261c2e0f322f906eadc6",
+      "size": 999550,
+      "minCoreVersion": "0.2.0",
+      "entitlement": "diagram",
+      "notes": "Diagram is now its own HUB module and saves/opens through the HUB. PNG export works in the HUB, and every export says when it fails or is cancelled. Rack frames have their own group at the top of the Rack inventory; dropping inside a frame places the frame. PNG watermark fixed on Safari."
+    },
+    {
       "id": "ledwall",
       "version": "0.4.17",
       "url": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.17/ledwall-0.4.17.epm",
