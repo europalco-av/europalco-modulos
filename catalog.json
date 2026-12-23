@@ -1,3 +1,15 @@
 {
-  "modules": []
+  "modules": [
+    {
+      "id": "ledwall",
+      "version": "0.4.12",
+      "url": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.12/ledwall-0.4.12.epm",
+      "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.12/ledwall-0.4.12.epm.seal",
+      "sha256": "2093f140cff872f89522f4d8c3a9cb5ae291bfc3821f2d55ad5ae0f671c3c728",
+      "size": 434646,
+      "minCoreVersion": "0.2.0",
+      "entitlement": "ledwall",
+      "notes": "Packing list: QB instead of NaN for the serrated clamps."
+    }
+  ]
 }
