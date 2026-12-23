@@ -2,14 +2,14 @@
   "modules": [
     {
       "id": "ledwall",
-      "version": "0.4.12",
-      "url": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.12/ledwall-0.4.12.epm",
-      "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.12/ledwall-0.4.12.epm.seal",
-      "sha256": "2093f140cff872f89522f4d8c3a9cb5ae291bfc3821f2d55ad5ae0f671c3c728",
-      "size": 434646,
+      "version": "0.4.17",
+      "url": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.17/ledwall-0.4.17.epm",
+      "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.17/ledwall-0.4.17.epm.seal",
+      "sha256": "96f8f58b53dd1d7134f4dc21fe9f916d5c9613d4ea131715d353b2c305da965d",
+      "size": 439051,
       "minCoreVersion": "0.2.0",
       "entitlement": "ledwall",
-      "notes": "Packing list: QB instead of NaN for the serrated clamps."
+      "notes": "Projects keep their own cabinet weight and power, with a choice when the Library differs. The packing list shows Needed, Spare and Ship, and its PDF uses as many sheets as it needs. Flat screens can be made curved. Fixes for open curves."
     }
   ]
 }
