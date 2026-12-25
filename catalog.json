@@ -24,14 +24,14 @@
     },
     {
       "id": "showtime",
-      "version": "0.1.15",
-      "url": "https://github.com/europalco-av/europalco-modulos/releases/download/showtime-0.1.15/showtime-0.1.15.epm",
-      "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/showtime-0.1.15/showtime-0.1.15.epm.seal",
-      "sha256": "1d2fe5ec17220a54811c162cbbb1a1e58f67d474ae776524adda24cac5a62786",
-      "size": 1586544,
+      "version": "0.1.16",
+      "url": "https://github.com/europalco-av/europalco-modulos/releases/download/showtime-0.1.16/showtime-0.1.16.epm",
+      "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/showtime-0.1.16/showtime-0.1.16.epm.seal",
+      "sha256": "b6478936106cef0b53171efa882c940d74a7840e3fb724d9bc6f70455360e6ec",
+      "size": 1599216,
       "minCoreVersion": "0.2.0",
       "entitlement": "showtime",
-      "notes": "ShowTime now arrives and updates through the HUB, on Windows and Mac. Nothing else changes: your groups, connections, codes and settings stay as they are."
+      "notes": "Fixes an error that stopped ShowTime when a video ended while Main and Backup were out of sync. If one card fails, the others keep running. The manual is now included."
     }
   ]
 }
