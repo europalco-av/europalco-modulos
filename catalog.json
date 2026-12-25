@@ -24,14 +24,14 @@
     },
     {
       "id": "showtime",
-      "version": "0.1.16",
-      "url": "https://github.com/europalco-av/europalco-modulos/releases/download/showtime-0.1.16/showtime-0.1.16.epm",
-      "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/showtime-0.1.16/showtime-0.1.16.epm.seal",
-      "sha256": "b6478936106cef0b53171efa882c940d74a7840e3fb724d9bc6f70455360e6ec",
-      "size": 1599216,
+      "version": "0.1.17",
+      "url": "https://github.com/europalco-av/europalco-modulos/releases/download/showtime-0.1.17/showtime-0.1.17.epm",
+      "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/showtime-0.1.17/showtime-0.1.17.epm.seal",
+      "sha256": "e35a40a1399ba491f6df798fc9fbbe92aac2659bf4167f6097cd5add853f98d9",
+      "size": 1599427,
       "minCoreVersion": "0.2.0",
       "entitlement": "showtime",
-      "notes": "Fixes an error that stopped ShowTime when a video ended while Main and Backup were out of sync. If one card fails, the others keep running. The manual is now included."
+      "notes": "When a video has ended, the card now says \"Video ended\" instead of \"Less than 10 seconds\"."
     }
   ]
 }
