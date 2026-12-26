@@ -24,14 +24,14 @@
     },
     {
       "id": "showtime",
-      "version": "0.1.17",
-      "url": "https://github.com/europalco-av/europalco-modulos/releases/download/showtime-0.1.17/showtime-0.1.17.epm",
-      "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/showtime-0.1.17/showtime-0.1.17.epm.seal",
-      "sha256": "e35a40a1399ba491f6df798fc9fbbe92aac2659bf4167f6097cd5add853f98d9",
-      "size": 1599427,
+      "version": "0.1.18",
+      "url": "https://github.com/europalco-av/europalco-modulos/releases/download/showtime-0.1.18/showtime-0.1.18.epm",
+      "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/showtime-0.1.18/showtime-0.1.18.epm.seal",
+      "sha256": "976f0b1315b53a90b592ef703d0f5f08ccd1bdbb4c3565ab7bd6b2cee4a54b1d",
+      "size": 1600695,
       "minCoreVersion": "0.2.0",
       "entitlement": "showtime",
-      "notes": "When a video has ended, the card now says \"Video ended\" instead of \"Less than 10 seconds\"."
+      "notes": "\"This computer\" no longer gets stuck on the wrong port after the EP Agent restarts. The error now shows the port being tried."
     }
   ]
 }
