@@ -13,14 +13,14 @@
     },
     {
       "id": "ledwall",
-      "version": "0.4.17",
-      "url": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.17/ledwall-0.4.17.epm",
-      "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.17/ledwall-0.4.17.epm.seal",
-      "sha256": "96f8f58b53dd1d7134f4dc21fe9f916d5c9613d4ea131715d353b2c305da965d",
-      "size": 439051,
+      "version": "0.4.18",
+      "url": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.18/ledwall-0.4.18.epm",
+      "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.18/ledwall-0.4.18.epm.seal",
+      "sha256": "235a2b7aeeadb02693f76b1906069723dc403df2a6ee1f4a6d813bf1fb0d7ddb",
+      "size": 1706989,
       "minCoreVersion": "0.2.0",
       "entitlement": "ledwall",
-      "notes": "Projects keep their own cabinet weight and power, with a choice when the Library differs. The packing list shows Needed, Spare and Ship, and its PDF uses as many sheets as it needs. Flat screens can be made curved. Fixes for open curves."
+      "notes": "The LED Wall manual is now inside the HUB: open Help. The Live output page is packaged correctly. Nothing else changes."
     },
     {
       "id": "showtime",
