@@ -13,6 +13,17 @@
     },
     {
       "id": "ledwall",
+      "version": "0.4.20",
+      "url": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.20/ledwall-0.4.20.epm",
+      "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.20/ledwall-0.4.20.epm.seal",
+      "sha256": "5aed3fa17ce3cfa311ce57891749be5bfac8d96cece4fe78034484885ee06243",
+      "size": 1801000,
+      "minCoreVersion": "0.3.21",
+      "entitlement": "ledwall",
+      "notes": "Start page with recent projects and Open recent. Save writes to the same file. The HUB asks before closing with unsaved changes. New projects start with no screens, on the Project page."
+    },
+    {
+      "id": "ledwall",
       "version": "0.4.18",
       "url": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.18/ledwall-0.4.18.epm",
       "sealUrl": "https://github.com/europalco-av/europalco-modulos/releases/download/ledwall-0.4.18/ledwall-0.4.18.epm.seal",
